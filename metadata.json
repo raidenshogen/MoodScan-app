@@ -1,0 +1,7 @@
+{
+  "name": "MoodScan - AI Emotion Detection",
+  "description": "A high-performance React application simulating an edge-AI architecture for real-time facial emotion analysis, history tracking with Neon PostgreSQL, and local PDF report generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
